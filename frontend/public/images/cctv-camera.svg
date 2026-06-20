@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">CCTV camera placeholder</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eff6ff"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="cam" x1="0" x2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <path d="M410 105h90v46h-90z" fill="#0b4ea2"/>
+  <rect x="124" y="132" width="318" height="112" rx="28" fill="url(#cam)" stroke="#94a3b8" stroke-width="8"/>
+  <path d="M442 150h70c22 0 38 18 34 39l-10 51H425z" fill="#111827"/>
+  <circle cx="488" cy="195" r="38" fill="#0f172a"/>
+  <circle cx="488" cy="195" r="19" fill="#1d4ed8"/>
+  <circle cx="498" cy="184" r="8" fill="#bfdbfe"/>
+  <path d="M250 244v48h96v-48" fill="none" stroke="#475569" stroke-width="18" stroke-linecap="round"/>
+  <rect x="212" y="292" width="170" height="40" rx="18" fill="#f58220"/>
+  <path d="M160 172h208" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+</svg>

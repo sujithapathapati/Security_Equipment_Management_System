@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Safety helmet placeholder</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="helmet" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#ffb547"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <path d="M169 268c15-105 74-166 151-166s136 61 151 166" fill="url(#helmet)"/>
+  <path d="M197 268c13-72 58-116 123-116s110 44 123 116" fill="none" stroke="#fff7ed" stroke-width="22" opacity=".65"/>
+  <rect x="132" y="252" width="376" height="58" rx="24" fill="#0b4ea2"/>
+  <rect x="180" y="282" width="280" height="28" rx="14" fill="#073763"/>
+  <path d="M320 104v151" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity=".55"/>
+  <circle cx="502" cy="122" r="34" fill="#0b4ea2" opacity=".18"/>
+  <circle cx="145" cy="128" r="22" fill="#f58220" opacity=".25"/>
+</svg>
